@@ -3,9 +3,9 @@
 # =========================================================================
 # ARGs (can be passed to Build/Final) <BEGIN>
 ARG SaM_REPO=${SaM_REPO:-ghcr.io/kristianstad/secure_and_minimal}
-ARG ALPINE_VERSION=${ALPINE_VERSION:-3.24}
+ARG ALPINE_VERSION=${ALPINE_VERSION:-3.25}
 ARG ORIGO_VERSION=${ORIGO_VERSION:-2.10.0}
-ARG NGINX_VERSION=${NGINX_VERSION:-1.30.7}
+ARG NGINX_VERSION=${NGINX_VERSION:-1.30.9}
 ARG IMAGETYPE="application"
 ARG BASEIMAGE="ghcr.io/kristianstad/nginx:${NGINX_VERSION}"
 ARG CONTENTIMAGE1="node:alpine${ALPINE_VERSION}"
